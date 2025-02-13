@@ -1,12 +1,16 @@
 # Accessing Timur: 
 
-## Accessing for the first time: 
+## Accessing for the first time
 
-First login to the server and clone the repository. Using your terminal: 
+First login to the server and clone the repository. 
+
+Using your terminal (Windows 11/MacOS X and all Linux distributions come with a terminal, just search for "Terminal" to access it) type:
+
 ```ssh -Y username@timur.kennesaw.edu```
+
 (enter password) 
 
-In your home directory, clone the repositories: 
+In your home directory (i.e. the default directory when you are logged in), clone the repositories: 
 
 ```git clone https://github.com/apapaefs/phys3500k_sp25.git```
 
@@ -14,7 +18,7 @@ and
 
 ```git clone https://github.com/apapaefs/phys3500k_sp25_solutions.git```
 
-## To Synchronize the repositories: 
+## Synchronizing the repositories
 
 Whenever you need to synchronize the local versions of the repositories with the remote repository:
 
