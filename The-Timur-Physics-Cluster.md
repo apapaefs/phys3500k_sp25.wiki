@@ -32,7 +32,7 @@ Note that if there are changes to the files, then a conflict will be detected. I
 
 ```git stash```
 
-## To login to the JupyterHub server:
+## Logging into the JupyterHub Server:
 
 1. If you are not on the KSU network while at KSU, you will first need to use the GlobalProtect VPN.
 
@@ -40,7 +40,7 @@ Note that if there are changes to the files, then a conflict will be detected. I
 
 ```ssh -N -f -L 8887:localhost:8000 username@timur.kennesaw.edu```
 
-where ```username``` is your username. You will be asked to enter your password 
+where ```username``` is your username. You will be asked to enter your password.  
 
 Notes: 
 - The password will be hidden, so don't expect any feedback when typing the password!
