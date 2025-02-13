@@ -8,7 +8,11 @@ Using your terminal (Windows 11/MacOS X and all Linux distributions come with a 
 
 ```ssh -Y username@timur.kennesaw.edu```
 
-(enter password) 
+where ```username``` is your given username.
+
+Then enter your password. If this is your first time, change your password by typing:
+
+```passwd```
 
 In your home directory (i.e. the default directory when you are logged in), clone the repositories: 
 
